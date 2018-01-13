@@ -26,4 +26,6 @@ Everyone, please feel free to add new ideas or to add "clarification needed" to 
 * run iwyu (include what you use) on the source files to clean up header file usage
 * fix dates: The host OS reports them with +100 years
 * file names with non-ASCII symbols on the host show up as gibberish under Executor
+
+### done:
 * fix/quiet "Expected sizeof(x) to be y, got z" warnings in 64-bit code.
